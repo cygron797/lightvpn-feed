@@ -1,107 +1,272 @@
 [
   {
-    "index": 21,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.32.47:443?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8921",
-    "latency": 69
-  },
-  {
-    "index": 12,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.187.169:2096?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8912",
-    "latency": 82
-  },
-  {
     "index": 29,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.183.176:2087?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8929",
-    "latency": 86
-  },
-  {
-    "index": 13,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.18.33.3:8443?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8913",
-    "latency": 87
-  },
-  {
-    "index": 7,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.16.153.174:2087?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%897",
-    "latency": 89
-  },
-  {
-    "index": 3,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.33.110:2053?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%893",
-    "latency": 90
-  },
-  {
-    "index": 19,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@188.164.248.122:2096?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8919",
-    "latency": 91
-  },
-  {
-    "index": 5,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.16.146.61:2083?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%895",
-    "latency": 92
-  },
-  {
-    "index": 25,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.116.174:2096?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8925",
-    "latency": 92
-  },
-  {
-    "index": 26,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.16.246.135:2053?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8926",
-    "latency": 96
-  },
-  {
-    "index": 8,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.189.10:2096?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%898",
-    "latency": 98
-  },
-  {
-    "index": 22,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.67.75.80:8443?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8922",
-    "latency": 99
-  },
-  {
-    "index": 24,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.18.33.228:2096?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8924",
-    "latency": 100
-  },
-  {
-    "index": 1,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@188.164.248.200:2087?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%891",
-    "latency": 101
-  },
-  {
-    "index": 15,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.66.0.60:8443?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8915",
-    "latency": 105
-  },
-  {
-    "index": 4,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.150.143:443?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%894",
-    "latency": 107
-  },
-  {
-    "index": 20,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.53.219:2083?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8920",
-    "latency": 109
-  },
-  {
-    "index": 16,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.35.177:2083?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8916",
-    "latency": 115
-  },
-  {
-    "index": 28,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.216.251:2096?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8928",
-    "latency": 146
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.216.238:2083?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%899",
+    "latency": 126
   },
   {
     "index": 10,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.67.70.250:2087?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8910",
-    "latency": 158
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.168.123:2053?security=tls&type=ws&host=edge3.lightcomputer.site&fp=chrome&sni=edge3.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8910",
+    "latency": 135
+  },
+  {
+    "index": 40,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.170.172:2087?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8910",
+    "latency": 136
+  },
+  {
+    "index": 37,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.66.0.15:2053?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%897",
+    "latency": 143
+  },
+  {
+    "index": 44,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.138.183:2087?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%894",
+    "latency": 143
+  },
+  {
+    "index": 25,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.99.57:443?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%895",
+    "latency": 144
+  },
+  {
+    "index": 50,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.124.125:8443?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8910",
+    "latency": 146
+  },
+  {
+    "index": 26,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@141.101.113.49:2053?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%896",
+    "latency": 149
+  },
+  {
+    "index": 4,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.154.186:2087?security=tls&type=ws&host=edge3.lightcomputer.site&fp=chrome&sni=edge3.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%894",
+    "latency": 150
+  },
+  {
+    "index": 42,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.153.94:2053?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%892",
+    "latency": 150
+  },
+  {
+    "index": 5,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.16.218.170:2096?security=tls&type=ws&host=edge3.lightcomputer.site&fp=chrome&sni=edge3.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%895",
+    "latency": 151
+  },
+  {
+    "index": 58,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.151.174:2096?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%898",
+    "latency": 154
+  },
+  {
+    "index": 7,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@162.159.138.9:8443?security=tls&type=ws&host=edge3.lightcomputer.site&fp=chrome&sni=edge3.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%897",
+    "latency": 155
   },
   {
     "index": 30,
-    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.53.145:443?security=tls&type=ws&host=free.721907.xyz&fp=chrome&sni=free.721907.xyz&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8930",
-    "latency": 190
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.229.9:443?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8910",
+    "latency": 156
+  },
+  {
+    "index": 20,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.58.23:2053?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%8910",
+    "latency": 157
+  },
+  {
+    "index": 36,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.140.188:2053?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%896",
+    "latency": 157
+  },
+  {
+    "index": 46,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.67.15:8443?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%896",
+    "latency": 157
+  },
+  {
+    "index": 59,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.67.5:2087?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%899",
+    "latency": 160
+  },
+  {
+    "index": 18,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@188.164.248.189:8443?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%898",
+    "latency": 161
+  },
+  {
+    "index": 56,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.159.194:2053?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%896",
+    "latency": 162
+  },
+  {
+    "index": 38,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@162.159.236.2:2096?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%898",
+    "latency": 163
+  },
+  {
+    "index": 43,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.46.90:2053?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%893",
+    "latency": 163
+  },
+  {
+    "index": 57,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.67.5:2053?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%897",
+    "latency": 163
+  },
+  {
+    "index": 8,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.121.149:2053?security=tls&type=ws&host=edge3.lightcomputer.site&fp=chrome&sni=edge3.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%898",
+    "latency": 164
+  },
+  {
+    "index": 12,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.59.44:2083?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%892",
+    "latency": 164
+  },
+  {
+    "index": 22,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.17.34:2087?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%892",
+    "latency": 164
+  },
+  {
+    "index": 49,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.59.173:2083?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%899",
+    "latency": 164
+  },
+  {
+    "index": 27,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.137.34:2096?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%897",
+    "latency": 165
+  },
+  {
+    "index": 39,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@8.35.211.116:2053?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%899",
+    "latency": 165
+  },
+  {
+    "index": 13,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.136.102:8443?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%893",
+    "latency": 166
+  },
+  {
+    "index": 2,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.151.43:2083?security=tls&type=ws&host=edge3.lightcomputer.site&fp=chrome&sni=edge3.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%892",
+    "latency": 167
+  },
+  {
+    "index": 16,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.66.129.6:2053?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%896",
+    "latency": 169
+  },
+  {
+    "index": 55,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.132.3:2083?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%895",
+    "latency": 170
+  },
+  {
+    "index": 19,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.67.251.162:2096?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%899",
+    "latency": 175
+  },
+  {
+    "index": 53,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.46.68:2053?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%893",
+    "latency": 175
+  },
+  {
+    "index": 54,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.16.146.157:443?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%894",
+    "latency": 175
+  },
+  {
+    "index": 32,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.16.205.192:443?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%892",
+    "latency": 176
+  },
+  {
+    "index": 17,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.16.205.98:2053?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%897",
+    "latency": 179
+  },
+  {
+    "index": 24,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@162.159.236.17:2087?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%894",
+    "latency": 179
+  },
+  {
+    "index": 14,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.127.63:8443?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%894",
+    "latency": 180
+  },
+  {
+    "index": 34,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.67.154.85:8443?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%894",
+    "latency": 187
+  },
+  {
+    "index": 33,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@162.159.138.184:443?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%893",
+    "latency": 189
+  },
+  {
+    "index": 3,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.17.66:2087?security=tls&type=ws&host=edge3.lightcomputer.site&fp=chrome&sni=edge3.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%893",
+    "latency": 200
+  },
+  {
+    "index": 52,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.42.37:2096?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%892",
+    "latency": 204
+  },
+  {
+    "index": 23,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@162.159.152.147:8443?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%893",
+    "latency": 212
+  },
+  {
+    "index": 48,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.19.55.110:2083?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%898",
+    "latency": 213
+  },
+  {
+    "index": 28,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.67.156.251:2083?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%898",
+    "latency": 219
+  },
+  {
+    "index": 51,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.154.247:8443?security=tls&type=ws&host=edge.381756.xyz&fp=chrome&sni=edge.381756.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%891",
+    "latency": 237
+  },
+  {
+    "index": 11,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@162.159.138.58:443?security=tls&type=ws&host=edge4.lightcomputer.site&fp=chrome&sni=edge4.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%891",
+    "latency": 238
+  },
+  {
+    "index": 31,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.83.7:2053?security=tls&type=ws&host=edge.864159.xyz&fp=chrome&sni=edge.864159.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%891",
+    "latency": 263
+  },
+  {
+    "index": 45,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@162.159.236.242:2083?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%895",
+    "latency": 263
+  },
+  {
+    "index": 41,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.16.218.98:2087?security=tls&type=ws&host=edge.670428.xyz&fp=chrome&sni=edge.670428.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%891",
+    "latency": 277
+  },
+  {
+    "index": 21,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@172.64.154.170:2096?security=tls&type=ws&host=edge.518672.xyz&fp=chrome&sni=edge.518672.xyz&path=%2F&encryption=none&alpn=#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%891",
+    "latency": 278
+  },
+  {
+    "index": 1,
+    "url": "vless://a1318fc0-7270-4dce-88f2-0a8564bd8c25@104.17.208.171:2087?security=tls&type=ws&host=edge3.lightcomputer.site&fp=chrome&sni=edge3.lightcomputer.site&path=%2F&encryption=none#CF%E5%AE%98%E6%96%B9%E4%BC%98%E9%80%891",
+    "latency": 298
   }
 ]
